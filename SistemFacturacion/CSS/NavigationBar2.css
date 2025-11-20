@@ -1,0 +1,32 @@
+﻿ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #394A56;
+    font-family: Arial, sans-serif;
+}
+
+li {
+    float: left;
+}
+
+    li a {
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        transition: background-color 0.3s;
+    }
+
+        li a:hover:not(.active) {
+            background-color: #5C778B; 
+        }
+
+        
+        li a.active {
+            background-color: #8FBFDA;
+            color: #394A56;
+            font-weight: bold;
+        }
